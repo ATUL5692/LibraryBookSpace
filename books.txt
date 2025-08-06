@@ -1,0 +1,16 @@
+[
+  {
+    "title": "Sunday",
+    "author": "Roman",
+    "year": "2022",
+    "isbn": "abcd",
+    "is_borrowed": false
+  },
+  {
+    "title": "RedSea",
+    "author": "Roman",
+    "year": "2012",
+    "isbn": "2346784325",
+    "is_borrowed": true
+  }
+]
